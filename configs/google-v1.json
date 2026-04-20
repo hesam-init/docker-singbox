@@ -438,9 +438,13 @@
                      "test.gbugs-qa.chromium.org",
                      "update.crashlytics.com",
                      "www.destinationurl.com",
-                     "www.pxcc.com"
+                     "www.pxcc.com",
+                     "googlevideo.com",
+                     "go.dev"
                   ],
                   "domain_suffix": [
+                     ".go.dev",
+                     ".googlevideo.com",
                      ".android",
                      ".android.com",
                      ".androidify.com",
